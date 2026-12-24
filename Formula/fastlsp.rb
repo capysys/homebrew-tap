@@ -1,30 +1,30 @@
 class Fastlsp < Formula
   desc "Persistent polyglot LSP daemon and MCP server for coding agents"
   homepage "https://arthurffht.github.io/fastlsp/"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/arthurffht/fastlsp/releases/download/v0.2.0/fastlsp-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "000c389ce61e5a163b01062c2d3deaeab7b2bcf09e81ee79cb2c54a9a43d3c0b"
+      url "https://github.com/arthurffht/fastlsp/releases/download/v0.2.1/fastlsp-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "1f4844237454392bfb2a6165cf2d236e1a61a489d690a59e7e990845db11758c"
     end
 
     on_intel do
-      url "https://github.com/arthurffht/fastlsp/releases/download/v0.2.0/fastlsp-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c2f51e4b5bb6884c21deb13373f34054a8bc78d7b1c893407dbb5adb12280d1f"
+      url "https://github.com/arthurffht/fastlsp/releases/download/v0.2.1/fastlsp-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "14abcd81bb0a3cd5f9e99b42123a121f2009b60c4cf6ae024a3475931980337b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arthurffht/fastlsp/releases/download/v0.2.0/fastlsp-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "81da727ffab7bca09abad8153925c577516cd794a48cfee420b6a455b10260ea"
+      url "https://github.com/arthurffht/fastlsp/releases/download/v0.2.1/fastlsp-v0.2.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "95d74c4aacf5e6b863a5238f59c008a9750c33e0d57c7f2625e3d54256bcc41c"
     end
 
     on_intel do
-      url "https://github.com/arthurffht/fastlsp/releases/download/v0.2.0/fastlsp-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7e96731f396987d1dba02397cd47a9642980264237a476159ac6ce98e9b7cc3e"
+      url "https://github.com/arthurffht/fastlsp/releases/download/v0.2.1/fastlsp-v0.2.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5a0a1c95a8b250804ba4411fa4709a4742a8277b593508ca96b6a3f0be0210cf"
     end
   end
 
@@ -33,6 +33,6 @@ class Fastlsp < Formula
   end
 
   test do
-    assert_match "0.2.0", shell_output("#{bin}/fastlsp --version")
+    assert_match "0.2.1", shell_output("#{bin}/fastlsp --version")
   end
 end
