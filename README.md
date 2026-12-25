@@ -1,2 +1,2 @@
 # homebrew-tap
-Homebrew tap for arthurffht CLI tools
+Homebrew tap for capysys CLI tools
