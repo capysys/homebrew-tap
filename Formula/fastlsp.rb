@@ -1,30 +1,30 @@
 class Fastlsp < Formula
   desc "Persistent polyglot LSP daemon and MCP server for coding agents"
   homepage "https://capysys.github.io/fastlsp/"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/capysys/fastlsp/releases/download/v0.7.0/fastlsp-v0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f4ce9976c46de59da835f0cf4d98baca5ceaaec7811cd4a1aea40dc6f660adb4"
+      url "https://github.com/capysys/fastlsp/releases/download/v0.7.1/fastlsp-v0.7.1-aarch64-apple-darwin.tar.gz"
+      sha256 "7b698e02fa241991687f80a358851da8f01ac3783be05fd75eae37d64eef83cb"
     end
 
     on_intel do
-      url "https://github.com/capysys/fastlsp/releases/download/v0.7.0/fastlsp-v0.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "22d875990319bb01f8efc7cd612e7ba8cb1ecb34015dea1862a7a13a4f178cec"
+      url "https://github.com/capysys/fastlsp/releases/download/v0.7.1/fastlsp-v0.7.1-x86_64-apple-darwin.tar.gz"
+      sha256 "8f238a59e48be81acb75ac10c6904f9dd4a8d0f3959e1372dc469d282b4855ad"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/capysys/fastlsp/releases/download/v0.7.0/fastlsp-v0.7.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "47f576355125a7c9e8313c151dbdc8bf2bcf0160d84e6f006ca8b8f2ae4276f2"
+      url "https://github.com/capysys/fastlsp/releases/download/v0.7.1/fastlsp-v0.7.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "89b9a1b10f599a9b967f047fa2ca3058f24b19b2e02843f3bb2630b0ee64fe6f"
     end
 
     on_intel do
-      url "https://github.com/capysys/fastlsp/releases/download/v0.7.0/fastlsp-v0.7.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "bb10f056559105fd83fd61f1217cece96446bae20717e39970b369ef29a1e650"
+      url "https://github.com/capysys/fastlsp/releases/download/v0.7.1/fastlsp-v0.7.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ba624284c77471f12cfaae46bb0e4053ee7d4b462bd1a9b38d3fc09b4c303728"
     end
   end
 
@@ -33,6 +33,6 @@ class Fastlsp < Formula
   end
 
   test do
-    assert_match "0.7.0", shell_output("#{bin}/fastlsp --version")
+    assert_match "0.7.1", shell_output("#{bin}/fastlsp --version")
   end
 end
